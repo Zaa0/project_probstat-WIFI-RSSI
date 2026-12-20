@@ -1,0 +1,13 @@
+,RSSI sel terukur (dBm),Rata-rata RSSI per observasi (dBm),Jumlah AP terdeteksi
+n,358763.0,19861.0,19937.0
+mean,-78.497,-78.698,17.995
+median,-82.0,-78.8,17.0
+modus,-88.0,tidak bermakna,16.0
+min,-104.0,-96.167,0.0
+Q1,-88.0,-82.333,13.0
+Q3,-72.0,-75.571,22.0
+max,0.0,-51.053,51.0
+IQR,16.0,6.762,9.0
+varians,159.157,33.726,53.781
+std,12.616,5.807,7.334
+skewness,1.156,0.492,0.787
